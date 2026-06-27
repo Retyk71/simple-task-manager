@@ -14,7 +14,7 @@
 
 ## Технологии
 
-- **Язык:** C++11/17
+- **Язык:** C++11
 - **Библиотеки:** 
   - [nlohmann/json](https://github.com/nlohmann/json) — работа с JSON
 - **Сборка:** g++ / CLion
